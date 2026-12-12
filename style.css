@@ -302,6 +302,8 @@ mark.fill {
 
 /* Contact */
 .contact-lead { font-size: 1.2rem; max-width: 32rem; }
+.contact-email { margin-top: 0.75rem; }
+.contact-email span { font-weight: 600; }
 .hours { margin-top: 1.5rem; color: var(--muted); }
 
 /* Footer */
